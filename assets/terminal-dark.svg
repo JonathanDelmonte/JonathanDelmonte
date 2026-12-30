@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640" role="img" aria-label="JONATHAN DELMONTE. SOFTWARE ENGINEERING STUDENT  ·  JUIZ DE FORA, MG  ·  BRAZIL. 11 repositories, 3 stars, 2646 commits. Stack: TypeScript, JavaScript, Python, SQL, HTML, CSS, React, Next.js, Tailwind CSS, Three.js, React Three Fiber, GSAP, WebGL, Node.js, Express, REST APIs, PostgreSQL, ER Modeling, OOP, Git, GitHub, GitLab, Scrum / Agile, ClickUp, Responsive Design, Accessibility, Progressive Enhancement.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640" role="img" aria-label="JONATHAN DELMONTE. SOFTWARE ENGINEERING STUDENT  ·  JUIZ DE FORA, MG  ·  BRAZIL. 11 repositories, 3 stars, 2685 commits. Stack: TypeScript, JavaScript, Python, SQL, HTML, CSS, React, Next.js, Tailwind CSS, Three.js, React Three Fiber, GSAP, WebGL, Node.js, Express, REST APIs, PostgreSQL, ER Modeling, OOP, Git, GitHub, GitLab, Scrum / Agile, ClickUp, Responsive Design, Accessibility, Progressive Enhancement.">
 <defs>
   <radialGradient id="bg" cx="0.72" cy="0.16" r="1.0">
     <stop offset="0%"   stop-color="#08202B"/>
@@ -751,43 +751,43 @@
 <g class="r1_2">
 <line x1="428" y1="252" x2="428" y2="318" stroke="#153039" stroke-width="1"/>
 <text x="450.0" y="264.0" font-size="11" fill="#5E7C86" letter-spacing="2.2">COMMITS</text>
-<text x="450.0" y="308.0" font-size="34" fill="#E9F6F8" font-weight="700" letter-spacing="1">2 646</text>
+<text x="450.0" y="308.0" font-size="34" fill="#E9F6F8" font-weight="700" letter-spacing="1">2 685</text>
 </g>
 <g class="r1_3">
 <line x1="631" y1="252" x2="631" y2="318" stroke="#153039" stroke-width="1"/>
 <text x="653.0" y="264.0" font-size="11" fill="#5E7C86" letter-spacing="2.2">CODE</text>
-<text x="653.0" y="308.0" font-size="34" fill="#E9F6F8" font-weight="700" letter-spacing="1">19728 KB</text>
+<text x="653.0" y="308.0" font-size="34" fill="#E9F6F8" font-weight="700" letter-spacing="1">19831 KB</text>
 </g>
 <g class="r1_4">
 <text x="44.0" y="362.0" font-size="11" fill="#5E7C86" letter-spacing="2.2">LANGUAGES</text>
 <g transform="translate(44,374)"><g class="bargrow">
-<rect x="0.0" width="499.5" height="9" fill="#17E0D4" opacity="0.95"/>
-<rect x="502.5" width="182.2" height="9" fill="#17E0D4" opacity="0.81"/>
-<rect x="687.7" width="79.1" height="9" fill="#17E0D4" opacity="0.67"/>
-<rect x="769.8" width="26.9" height="9" fill="#17E0D4" opacity="0.53"/>
+<rect x="0.0" width="500.1" height="9" fill="#17E0D4" opacity="0.95"/>
+<rect x="503.1" width="181.2" height="9" fill="#17E0D4" opacity="0.81"/>
+<rect x="687.4" width="79.6" height="9" fill="#17E0D4" opacity="0.67"/>
+<rect x="770.0" width="26.7" height="9" fill="#17E0D4" opacity="0.53"/>
 <rect x="799.7" width="6.0" height="9" fill="#17E0D4" opacity="0.39"/>
 <rect x="808.7" width="6.0" height="9" fill="#17E0D4" opacity="0.32"/>
 </g></g>
 </g>
 <g class="r1_5">
 <rect x="44.0" y="400" width="7" height="7" fill="#17E0D4" opacity="0.95"/>
-<text x="58.0" y="407.0" font-size="11.5" fill="#9DBAC2">TypeScript 62.7%</text>
+<text x="58.0" y="407.0" font-size="11.5" fill="#9DBAC2">TypeScript 62.8%</text>
 <rect x="192.4" y="400" width="7" height="7" fill="#17E0D4" opacity="0.81"/>
-<text x="206.4" y="407.0" font-size="11.5" fill="#9DBAC2">Python 22.9%</text>
+<text x="206.4" y="407.0" font-size="11.5" fill="#9DBAC2">Python 22.7%</text>
 <rect x="313.2" y="400" width="7" height="7" fill="#17E0D4" opacity="0.67"/>
-<text x="327.2" y="407.0" font-size="11.5" fill="#9DBAC2">JavaScript 9.9%</text>
-<rect x="454.7" y="400" width="7" height="7" fill="#17E0D4" opacity="0.53"/>
-<text x="468.7" y="407.0" font-size="11.5" fill="#9DBAC2">CSS 3.4%</text>
-<rect x="547.9" y="400" width="7" height="7" fill="#17E0D4" opacity="0.39"/>
-<text x="561.9" y="407.0" font-size="11.5" fill="#9DBAC2">HTML 0.5%</text>
-<rect x="648.0" y="400" width="7" height="7" fill="#17E0D4" opacity="0.32"/>
-<text x="662.0" y="407.0" font-size="11.5" fill="#9DBAC2">Other 0.7%</text>
+<text x="327.2" y="407.0" font-size="11.5" fill="#9DBAC2">JavaScript 10.0%</text>
+<rect x="461.6" y="400" width="7" height="7" fill="#17E0D4" opacity="0.53"/>
+<text x="475.6" y="407.0" font-size="11.5" fill="#9DBAC2">CSS 3.4%</text>
+<rect x="554.8" y="400" width="7" height="7" fill="#17E0D4" opacity="0.39"/>
+<text x="568.8" y="407.0" font-size="11.5" fill="#9DBAC2">HTML 0.5%</text>
+<rect x="654.9" y="400" width="7" height="7" fill="#17E0D4" opacity="0.32"/>
+<text x="668.9" y="407.0" font-size="11.5" fill="#9DBAC2">Other 0.7%</text>
 </g>
 <g class="r1_6">
 <text x="44.0" y="466.0" font-size="11" fill="#5E7C86" letter-spacing="2.2">ACTIVITY · LAST 12 MONTHS</text>
-<text x="856.0" y="466.0" font-size="11" fill="#17E0D4" letter-spacing="2.2" text-anchor="end">2 758 CONTRIBUTIONS</text>
-<path d="M44.00,548.53 C56.55,548.54 92.72,548.82 117.82,548.60 C142.92,548.38 166.54,548.21 191.64,547.21 C216.73,546.22 240.36,543.70 265.45,542.77 C290.55,541.84 314.17,543.07 339.27,541.75 C364.37,540.42 387.99,534.73 413.09,534.97 C438.19,535.20 461.81,541.14 486.91,543.13 C512.01,545.13 535.63,554.34 560.73,546.70 C585.83,539.07 609.45,503.10 634.55,498.22 C659.64,493.33 683.27,512.87 708.36,517.98 C733.46,523.08 757.08,534.03 782.18,528.26 C807.28,522.48 843.45,491.52 856.00,484.00 L856,552 L44,552 Z" fill="url(#areag)"/>
-<path d="M44.00,548.53 C56.55,548.54 92.72,548.82 117.82,548.60 C142.92,548.38 166.54,548.21 191.64,547.21 C216.73,546.22 240.36,543.70 265.45,542.77 C290.55,541.84 314.17,543.07 339.27,541.75 C364.37,540.42 387.99,534.73 413.09,534.97 C438.19,535.20 461.81,541.14 486.91,543.13 C512.01,545.13 535.63,554.34 560.73,546.70 C585.83,539.07 609.45,503.10 634.55,498.22 C659.64,493.33 683.27,512.87 708.36,517.98 C733.46,523.08 757.08,534.03 782.18,528.26 C807.28,522.48 843.45,491.52 856.00,484.00" fill="none" stroke="#17E0D4" stroke-width="2" stroke-linecap="round" pathLength="1" class="trace" filter="url(#glow)"/>
+<text x="856.0" y="466.0" font-size="11" fill="#17E0D4" letter-spacing="2.2" text-anchor="end">2 797 CONTRIBUTIONS</text>
+<path d="M44.00,548.53 C56.55,548.54 92.72,548.81 117.82,548.60 C142.92,548.39 166.54,548.22 191.64,547.27 C216.73,546.32 240.36,543.90 265.45,543.01 C290.55,542.12 314.17,543.31 339.27,542.04 C364.37,540.76 387.99,535.31 413.09,535.54 C438.19,535.77 461.81,541.45 486.91,543.36 C512.01,545.27 535.63,554.10 560.73,546.78 C585.83,539.47 609.45,505.02 634.55,500.34 C659.64,495.66 683.27,514.38 708.36,519.27 C733.46,524.16 757.08,535.11 782.18,529.12 C807.28,523.12 843.45,491.67 856.00,484.00 L856,552 L44,552 Z" fill="url(#areag)"/>
+<path d="M44.00,548.53 C56.55,548.54 92.72,548.81 117.82,548.60 C142.92,548.39 166.54,548.22 191.64,547.27 C216.73,546.32 240.36,543.90 265.45,543.01 C290.55,542.12 314.17,543.31 339.27,542.04 C364.37,540.76 387.99,535.31 413.09,535.54 C438.19,535.77 461.81,541.45 486.91,543.36 C512.01,545.27 535.63,554.10 560.73,546.78 C585.83,539.47 609.45,505.02 634.55,500.34 C659.64,495.66 683.27,514.38 708.36,519.27 C733.46,524.16 757.08,535.11 782.18,529.12 C807.28,523.12 843.45,491.67 856.00,484.00" fill="none" stroke="#17E0D4" stroke-width="2" stroke-linecap="round" pathLength="1" class="trace" filter="url(#glow)"/>
 <line x1="44" y1="552" x2="856" y2="552" stroke="#153039" stroke-width="1"/>
 <text x="44.0" y="571.0" font-size="10" fill="#5E7C86" text-anchor="middle" opacity="0.750">J</text>
 <text x="117.8" y="571.0" font-size="10" fill="#5E7C86" text-anchor="middle" opacity="0.750">F</text>
@@ -909,7 +909,7 @@
 <line x1="44" y1="596" x2="856" y2="596" stroke="url(#fade)" stroke-width="1"/>
 <circle cx="48" cy="617" r="3.4" fill="#17E0D4" class="dot" filter="url(#glow)"/>
 <text x="61.0" y="621.0" font-size="11" fill="#9DBAC2" letter-spacing="2.2">OPEN TO INTERNSHIP</text>
-<text x="856.0" y="621.0" font-size="11" fill="#5E7C86" letter-spacing="2.2" text-anchor="end">UPDATED 29 DEC 2026</text>
+<text x="856.0" y="621.0" font-size="11" fill="#5E7C86" letter-spacing="2.2" text-anchor="end">UPDATED 30 DEC 2026</text>
 <rect width="900" height="640" fill="url(#vig)"/>
 <rect width="900" height="640" filter="url(#grain)" opacity="0.038"/>
 <rect width="900" height="640" fill="url(#scan2)"/>
